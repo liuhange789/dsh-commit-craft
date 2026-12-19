@@ -1,0 +1,19 @@
+{
+  "name": "dsh-commit-craft",
+  "displayName": { "en": "Commit Craft", "zh": "提交工匠" },
+  "tagline": {
+    "en": "Clean commits, changelogs and PRs from your real diff in 3 seconds.",
+    "zh": "从真实 diff 写出 Commit、CHANGELOG 和 PR 描述"
+  },
+  "description": {
+    "en": "Clean commits, changelogs and PRs from your real diff in 3 seconds. No config, no API key: 3 commit candidates matched to your repo style, Keep a Changelog entries from any tag range, and a 5-section PR draft. Read-only by default.",
+    "zh": "从真实 diff 写出 Commit、CHANGELOG 和 PR 描述：3 条候选提交信息自动匹配仓库风格，任意 tag 区间生成 Keep a Changelog，PR 五段式草稿。默认只读，加 --yes 才提交。"
+  },
+  "tags": ["dsh", "git", "commit", "changelog", "pull-request", "conventional-commits"],
+  "tools": ["commit_craft", "changelog_build", "pr_draft"],
+  "commands": ["commit", "changelog", "pr"],
+  "install": "dsh plugin --profile web add dsh-commit-craft",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "提交工匠",
+    "description": "从真实 diff 写出 Commit、CHANGELOG 和 PR 描述：3 条候选提交信息、Keep a Changelog 发布日志、PR 五段式草稿。零配置、零密钥、离线可用，只依赖本机 git。"
+  }
+}

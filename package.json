@@ -1,0 +1,27 @@
+{
+  "name": "dsh-commit-craft",
+  "version": "0.1.0",
+  "description": "Clean commits, changelogs and PRs from your real diff in 3 seconds. No config, no API key: works offline with your local git.",
+  "keywords": ["dsh", "dsh-plugin", "git", "commit", "changelog", "release-notes", "pull-request", "conventional-commits", "productivity"],
+  "author": "liuhange",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["lib", "cordis.patch.yml", "locale", "README.md", "README.zh.md", "LICENSE", "listing.json"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/build.mjs && node --test test/*.test.js"
+  },
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20" },
+  "repository": { "type": "git", "url": "git+https://github.com/liuhange789/dsh-commit-craft.git" },
+  "homepage": "https://github.com/liuhange789/dsh-commit-craft#readme",
+  "bugs": { "url": "https://github.com/liuhange789/dsh-commit-craft/issues" },
+  "publishConfig": { "access": "public", "provenance": true }
+}

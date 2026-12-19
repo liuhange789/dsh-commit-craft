@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Commit Craft",
+    "description": "Clean commits, changelogs and PRs from your real diff in 3 seconds. No config, no API key: works offline with your local git."
+  }
+}
