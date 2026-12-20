@@ -1,8 +1,8 @@
 {
   "name": "dsh-commit-craft",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Clean commits, changelogs and PRs from your real diff in 3 seconds. No config, no API key: works offline with your local git.",
-  "keywords": ["dsh", "dsh-plugin", "git", "commit", "changelog", "release-notes", "pull-request", "conventional-commits", "productivity"],
+  "keywords": ["dsh", "dsh-plugin", "git", "commit", "changelog", "release-notes", "pull-request", "conventional-commits", "productivity","提交信息","变更日志","PR"],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
